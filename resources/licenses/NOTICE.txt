@@ -1,0 +1,69 @@
+哦~鲸播 · 本地 AI 视频修复工具
+第三方组件与版本
+
+可选本地组件（基础版不含以下 NVIDIA 文件）
+NVEncC x64 9.44 · rigaya
+https://github.com/rigaya/NVEnc/releases/tag/9.44
+https://github.com/rigaya/NVEnc/tree/9.44
+NVEncC_9.44_x64.7z SHA-256
+c0624adae3e66229cc661ec3f8a6d381bf20b50e55aae41c616e596081792be2
+See NVEnc.txt for the source license and notices. An optional user-provided vsr directory may contain
+the standalone NVEncC application, its NGX bridge and selected accompanying
+runtime libraries from this archive. The separate FFmpeg, libass, libplacebo,
+CUDA, VC runtime and NVIDIA NGX components retain their respective licenses.
+https://ffmpeg.org/   https://github.com/libass/libass
+https://code.videolan.org/videolan/libplacebo
+https://docs.nvidia.com/cuda/eula/index.html
+
+NVIDIA Video Super Resolution · NVIDIA Corporation
+NVIDIA-signed nvngx_vsr.dll from the above package, used locally via NGX.
+https://docs.nvidia.com/maxine/vfx/latest/Filters/VideoSuperResolution.html
+https://catalog.ngc.nvidia.com/orgs/nvidia/maxine/collections/nvvfxvideosuperres
+This local build does not grant redistribution rights for third-party software.
+Check the applicable NVIDIA software, AI product and model terms before sharing.
+
+基础版组件
+Anime4K · bloc97, MIT
+https://github.com/bloc97/Anime4K/tree/7684e9586f8dcc738af08a1cdceb024cc184f426
+The Restore CNN Soft M shader is used in restore.glsl. The combined upscale.glsl
+uses the same restore shader followed by the x2 CNN M shader with intermediate
+texture names prefixed to prevent collisions. License in Anime4K.txt.
+
+FFmpeg & ffprobe · Gyan 9.1 full build, GPL v3
+https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-full_build.7z
+SHA-256 1a86f2c8b51b4990ae9a0b0f8bd4f345f5c79389d293ac3fda128a58ec507b16
+See FFmpeg.txt and FFmpeg-Build.txt for copyright, build flags and version.
+https://github.com/FFmpeg/FFmpeg/commit/74e4393595
+
+Python 3.12.10 · Python Software Foundation
+https://www.python.org/downloads/release/python-31210/
+See Python.txt.
+
+Qt for Python · PySide6, Shiboken6, Qt 6.12.1
+https://www.qt.io/development/qt-framework/qt-for-python
+https://code.qt.io/cgit/pyside/pyside-setup.git/
+https://download.qt.io/official_releases/qt/
+See LGPL-3.0.txt and FFmpeg.txt for the LGPL and GPL texts. Qt Multimedia
+uses its own FFmpeg shared libraries for playback. These are separate from
+the external rendering executables. https://ffmpeg.org/releases/
+
+PyInstaller 6.22.3
+https://pyinstaller.org/
+https://github.com/pyinstaller/pyinstaller/tree/v6.22.3
+
+哦~鲸播 2.2.0
+Depth Anything V2 Small · Apache License 2.0, see Apache-2.0.txt
+https://github.com/DepthAnything/Depth-Anything-V2
+ONNX conversion by ONNX Community, model.onnx (unmodified)
+https://huggingface.co/onnx-community/depth-anything-v2-small/tree/4472b7362082ad9968fee890ca0f1e5aca36b93d
+SHA256 afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c
+ONNX Runtime DirectML 1.24.4, PyAV 19.1.0, OpenCV headless 5.1.0.95, NumPy 2.5.5.
+See accompanying licenses and third party notices. No third-party DLSS 5 runtime is packaged.
+
+Distribution notes for 2.2.0
+https://github.com/yanggengbo/-/releases/download/v2.2.0/OJingBo-ThirdParty-Sources.zip
+Qt / PySide6 6.12.1 shared libraries (LGPL v3), FFmpeg 9.0.2 for Qt (LGPL 2.1 or later)
+and FFmpeg 9.1 for PyAV (LGPL 3 or later per its build information).
+For PyAV vendor patches and build scripts see https://github.com/PyAV-Org/pyav-ffmpeg/tree/9.1-2
+Separate ffmpeg.exe and ffprobe.exe are GPL v3. The command-line and shared library builds differ.
+Refer to the included source and license files for individual codec and library terms.

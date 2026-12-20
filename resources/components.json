@@ -1,0 +1,31 @@
+{
+  "vsr": {
+    "avcodec-63.dll": "4ee57ff15e8cbb1317c5c6d9bba6565e85bd6bc4fe2238283090fff8812a8218",
+    "avdevice-63.dll": "2e1c8cc6c59e5b90fbb2a2f1cb1cc1d110e1c6fa0c20248c7c7a6a038b828e2a",
+    "avfilter-12.dll": "89bc0942590e879277d7034b941afdab5dcbedfc48d3450fa108cbf06083f2c7",
+    "avformat-63.dll": "ef188a428e5372d8a96c2736c2130a7c76f66f570f9e9b7b2769584075c6101f",
+    "avutil-61.dll": "735fcb01b51d52535a170e6db599cc15b1159e6fb319b0b7aef84c8783710217",
+    "cudart64_110.dll": "edc35e7d0fa3f257bbedfa7888911080c5696acdd40b6187b6dd0173f20759ad",
+    "cudart64_12.dll": "f5fb39dab8d8c5e7cf7e6e9b12ec1d27e4a6505a6bce28dd34aa1e9a26b4d9e3",
+    "libass-9.dll": "e2cb9a03a34a94b8c52be771d633bd94deaeadb291ee90d2153bfcfbe66a83e2",
+    "libplacebo-387.dll": "7f0bc1f3bb1c0ac2cb61ae7b8216915808bd24d551f471d6ad48078537236af1",
+    "msvcp140.dll": "a030dc2dfd2eca28a9375c92989adf4daf161f988db5e16b9e10678eb0dff4c7",
+    "NVEncC64.exe": "41a4c5c3c03e4001b5e901660516a6151e82727de2799d7a4b9620205cdf4a74",
+    "NVEncNVSDKNGX.dll": "39fb1a1692c7670866ec0363421bc54b65bca22e92a93bb8b95cbe2f826bf6f9",
+    "nvngx_vsr.dll": "3ed97a8f5dd0afd5ceb9e98b3fa9a868a134f74103b3747e9765595606c3f509",
+    "nvrtc-builtins64_118.dll": "8642cd940445f0eb79ae73c04b3dfb8c8e61fc3aca191dc2239b28a9cb6964d8",
+    "nvrtc64_112_0.dll": "7a1d6c894d9db5f043e7cca5ea328bc4f29c45aa7af3f0dd1bde1f31f02b41bd",
+    "swresample-7.dll": "3771b896864b7f33cbbb19d981751456bcc7d5296ae362bc34467994cfdd10f6",
+    "vcruntime140.dll": "f843cd00d9aff9a902dd7c98d6137639a10bd84904d81a085c28a3b29f8223c1",
+    "vcruntime140_1.dll": "e4e85eea1106d361923995e53a0b961a28d4fb58555f40945003f35e5bf2c273"
+  },
+  "core": {
+    "whale-light.png": "c1f2853d97e8165386fcdcd7f89143140605e6fc149d5087cd7e07b00907f10e",
+    "whale-dark.png": "dff6ae8fbc1f80653f9cf477172cbaf0620b81e2e53c8656ea15483934e24f30",
+    "bin/ffmpeg.exe": "3ab4a9c404504ebff6662d6a48661db952f88ee7fb7d5949a711cad7a763b2cf",
+    "bin/ffprobe.exe": "ff181a5b52664aae7a9f673c3a718440706b33511e8a3e38064ff4f21f1a7bed",
+    "depth/small.onnx": "afb6a5c28f3b6bf1618c6e43f02073ef9dfdc70e937502d51603e57b0a1df10c",
+    "shaders/restore.glsl": "96450018fe421a64b28a07d1e97a464d5f17ab658b3a47fc0e1dcf86736132f4",
+    "shaders/upscale.glsl": "cdf97e48a95019e4579e38516e6e26a81f30a196188f5d5565b84f34b934b95c"
+  }
+}

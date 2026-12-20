@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.glsl -text
+*.ico binary
+*.png binary
+*.ps1 -text
+*.nsi -text
