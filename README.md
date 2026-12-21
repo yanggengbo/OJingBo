@@ -18,7 +18,7 @@
 
 把下面这句话发给能在 Windows 本机执行安装的 AI。
 
-> 帮我配置安装好这个链接的程序 https://github.com/yanggengbo/-
+> 帮我配置安装好这个链接的程序 https://github.com/yanggengbo/OJingBo
 
 默认安装稳定版，完成后双击桌面的「哦~鲸播」。没有本机操作权限的助手只能提供步骤。
 
